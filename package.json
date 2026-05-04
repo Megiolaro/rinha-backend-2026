@@ -1,0 +1,9 @@
+{
+  "name": "Rinha-Backend-2026",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "fastify": "^5.8.5"
+  }
+}
